@@ -1,0 +1,9 @@
+{
+    "food": ["swiggy", "zomato", "burger", "pizza", "coffee", "starbucks", "mcdonalds", "subway", "restaurant", "cafe", "tea", "lunch", "dinner", "breakfast", "snack"],
+    "transport": ["uber", "ola", "rapido", "fuel", "petrol", "diesel", "bus", "train", "metro", "flight", "taxi", "cab"],
+    "shopping": ["amazon", "flipkart", "myntra", "ajio", "clothes", "shoes", "electronics", "gadget", "headphones", "phone", "laptop"],
+    "entertainment": ["movie", "netflix", "prime", "hotstar", "spotify", "youtube", "game", "steam", "playstation", "xbox"],
+    "bills": ["electricity", "water", "gas", "internet", "wifi", "mobile", "recharge", "rent"],
+    "health": ["medicine", "doctor", "hospital", "pharmacy", "gym", "fitness", "yoga"],
+    "travel": ["hotel", "airbnb", "trip", "vacation", "tour"]
+}
